@@ -40,8 +40,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://github.com/mlm-games/Mages/releases/download/5.5.9/mages-5.5.9-vendored-sources.tar.gz
-        sha256: 43ca31be57faad05bb3e6d0a200001733b828b117c5cbab719e19a6f2dbd7e12
+        url: https://github.com/mlm-games/Mages/releases/download/5.6.0/mages-5.6.0-vendored-sources.tar.gz
+        sha256: e0a9d93e7fe5332c552458be329e65d46e370da2d9779b5f874abc61fd780b6a
         strip-components: 1
         x-checker-data:
           type: json
